@@ -60,17 +60,17 @@
 </head>
 <body>
   <h1>My Known Recipes</h1>
-  <div class="sub">Updated 2026-12-04 23:45 · 185 recipes across 5 professions</div>
+  <div class="sub">Updated 2026-12-05 00:12 · 202 recipes across 6 professions</div>
 
   <div class="stats">
-    <div class="stat"><b>103</b><span>Enchanting</span></div><div class="stat"><b>67</b><span>Tailoring</span></div><div class="stat"><b>13</b><span>Cooking</span></div><div class="stat"><b>1</b><span>Fishing</span></div><div class="stat"><b>1</b><span>First Aid</span></div>
+    <div class="stat"><b>103</b><span>Enchanting</span></div><div class="stat"><b>67</b><span>Tailoring</span></div><div class="stat"><b>17</b><span>Alchemy</span></div><div class="stat"><b>13</b><span>Cooking</span></div><div class="stat"><b>1</b><span>Fishing</span></div><div class="stat"><b>1</b><span>First Aid</span></div>
   </div>
 
   <div class="controls">
     <input id="search" placeholder="Search recipe name…" oninput="filter()">
     <select id="prof" onchange="filter()">
       <option value="">All professions</option>
-      <option>Cooking</option><option>Enchanting</option><option>First Aid</option><option>Fishing</option><option>Tailoring</option>
+      <option>Alchemy</option><option>Cooking</option><option>Enchanting</option><option>First Aid</option><option>Fishing</option><option>Tailoring</option>
     </select>
   </div>
 
@@ -85,6 +85,108 @@
     </thead>
     <tbody>
       
+        <tr data-prof="Alchemy" data-name="blackmouth oil" data-mats="{&quot;Empty Vial&quot;: 1, &quot;Oily Blackmouth&quot;: 2}">
+          <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Blackmouth Oil</a></td>
+          <td class="prof">Alchemy</td>
+          <td class="num">2</td>
+          <td class="muted">scanned</td>
+        </tr>
+        <tr data-prof="Alchemy" data-name="cerulean dye" data-mats="{&quot;Empty Vial&quot;: 1, &quot;Frilled Lichen&quot;: 2}">
+          <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Cerulean Dye</a></td>
+          <td class="prof">Alchemy</td>
+          <td class="num">2</td>
+          <td class="muted">scanned</td>
+        </tr>
+        <tr data-prof="Alchemy" data-name="draught of water breathing" data-mats="{&quot;Empty Vial&quot;: 1, &quot;Stranglekelp&quot;: 1, &quot;Blackmouth Oil&quot;: 2}">
+          <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Draught of Water Breathing</a></td>
+          <td class="prof">Alchemy</td>
+          <td class="num">3</td>
+          <td class="muted">scanned</td>
+        </tr>
+        <tr data-prof="Alchemy" data-name="elixir of minor defense" data-mats="{&quot;Silverleaf&quot;: 1, &quot;Peacebloom&quot;: 1, &quot;Empty Vial&quot;: 1}">
+          <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Elixir of Minor Defense</a></td>
+          <td class="prof">Alchemy</td>
+          <td class="num">3</td>
+          <td class="muted">scanned</td>
+        </tr>
+        <tr data-prof="Alchemy" data-name="elixir of minor force" data-mats="{&quot;Silverleaf&quot;: 1, &quot;Empty Vial&quot;: 1}">
+          <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Elixir of Minor Force</a></td>
+          <td class="prof">Alchemy</td>
+          <td class="num">2</td>
+          <td class="muted">scanned</td>
+        </tr>
+        <tr data-prof="Alchemy" data-name="elixir of minor fortitude" data-mats="{&quot;Earthroot&quot;: 2, &quot;Empty Vial&quot;: 1, &quot;Peacebloom&quot;: 1}">
+          <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Elixir of Minor Fortitude</a></td>
+          <td class="prof">Alchemy</td>
+          <td class="num">3</td>
+          <td class="muted">scanned</td>
+        </tr>
+        <tr data-prof="Alchemy" data-name="elixir of minor strength" data-mats="{&quot;Silverleaf&quot;: 1, &quot;Earthroot&quot;: 1, &quot;Empty Vial&quot;: 1}">
+          <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Elixir of Minor Strength</a></td>
+          <td class="prof">Alchemy</td>
+          <td class="num">3</td>
+          <td class="muted">scanned</td>
+        </tr>
+        <tr data-prof="Alchemy" data-name="elixir of spirit" data-mats="{&quot;Khadgar&#x27;s Whisker&quot;: 3, &quot;Leaded Vial&quot;: 1, &quot;Kingsblood&quot;: 1}">
+          <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Elixir of Spirit</a></td>
+          <td class="prof">Alchemy</td>
+          <td class="num">3</td>
+          <td class="muted">scanned</td>
+        </tr>
+        <tr data-prof="Alchemy" data-name="elixir of wisdom" data-mats="{&quot;Briarthorn&quot;: 2, &quot;Mageroyal&quot;: 1, &quot;Empty Vial&quot;: 1}">
+          <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Elixir of Wisdom</a></td>
+          <td class="prof">Alchemy</td>
+          <td class="num">3</td>
+          <td class="muted">scanned</td>
+        </tr>
+        <tr data-prof="Alchemy" data-name="mana well" data-mats="{&quot;Empty Vial&quot;: 1, &quot;Peacebloom&quot;: 1}">
+          <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Mana Well</a></td>
+          <td class="prof">Alchemy</td>
+          <td class="num">2</td>
+          <td class="muted">scanned</td>
+        </tr>
+        <tr data-prof="Alchemy" data-name="minor arcane elixir" data-mats="{&quot;Empty Vial&quot;: 1, &quot;Peacebloom&quot;: 1}">
+          <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Minor Arcane Elixir</a></td>
+          <td class="prof">Alchemy</td>
+          <td class="num">2</td>
+          <td class="muted">scanned</td>
+        </tr>
+        <tr data-prof="Alchemy" data-name="minor magic resistance potion" data-mats="{&quot;Mageroyal&quot;: 3, &quot;Empty Vial&quot;: 1, &quot;Wild Steelbloom&quot;: 1}">
+          <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Minor Magic Resistance Potion</a></td>
+          <td class="prof">Alchemy</td>
+          <td class="num">3</td>
+          <td class="muted">scanned</td>
+        </tr>
+        <tr data-prof="Alchemy" data-name="minor mana potion" data-mats="{&quot;Mageroyal&quot;: 1, &quot;Empty Vial&quot;: 1, &quot;Peacebloom&quot;: 1}">
+          <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Minor Mana Potion</a></td>
+          <td class="prof">Alchemy</td>
+          <td class="num">3</td>
+          <td class="muted">scanned</td>
+        </tr>
+        <tr data-prof="Alchemy" data-name="minor rejuvenation potion" data-mats="{&quot;Mageroyal&quot;: 2, &quot;Empty Vial&quot;: 1, &quot;Peacebloom&quot;: 1}">
+          <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Minor Rejuvenation Potion</a></td>
+          <td class="prof">Alchemy</td>
+          <td class="num">3</td>
+          <td class="muted">scanned</td>
+        </tr>
+        <tr data-prof="Alchemy" data-name="minor troll&#x27;s blood elixir" data-mats="{&quot;Peacebloom&quot;: 1, &quot;Empty Vial&quot;: 1, &quot;Earthroot&quot;: 2}">
+          <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Minor Troll&#x27;s Blood Elixir</a></td>
+          <td class="prof">Alchemy</td>
+          <td class="num">3</td>
+          <td class="muted">scanned</td>
+        </tr>
+        <tr data-prof="Alchemy" data-name="sulfuric acid" data-mats="{&quot;Pyrite&quot;: 2, &quot;Empty Vial&quot;: 1}">
+          <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Sulfuric Acid</a></td>
+          <td class="prof">Alchemy</td>
+          <td class="num">2</td>
+          <td class="muted">scanned</td>
+        </tr>
+        <tr data-prof="Alchemy" data-name="swim speed potion" data-mats="{&quot;Empty Vial&quot;: 1, &quot;Swiftthistle&quot;: 1, &quot;Blackmouth Oil&quot;: 1}">
+          <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Swim Speed Potion</a></td>
+          <td class="prof">Alchemy</td>
+          <td class="num">3</td>
+          <td class="muted">scanned</td>
+        </tr>
         <tr data-prof="Cooking" data-name="basic campfire" data-mats="{&quot;Simple Wood&quot;: 1}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Basic Campfire</a></td>
           <td class="prof">Cooking</td>
@@ -181,7 +283,7 @@
           <td class="num">2</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Enchanting" data-name="enchant 2h weapon - lesser impact" data-mats="{&quot;Large Glimmering Shard&quot;: 1, &quot;Soul Dust&quot;: 1}">
+        <tr data-prof="Enchanting" data-name="enchant 2h weapon - lesser impact" data-mats="{&quot;Soul Dust&quot;: 1, &quot;Large Glimmering Shard&quot;: 1}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Enchant 2H Weapon - Lesser Impact</a></td>
           <td class="prof">Enchanting</td>
           <td class="num">2</td>
@@ -415,7 +517,7 @@
           <td class="num">1</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Enchanting" data-name="enchant chest - minor stats" data-mats="{&quot;Large Glimmering Shard&quot;: 1, &quot;Soul Dust&quot;: 1, &quot;Lesser Astral Essence&quot;: 1}">
+        <tr data-prof="Enchanting" data-name="enchant chest - minor stats" data-mats="{&quot;Large Glimmering Shard&quot;: 1, &quot;Lesser Astral Essence&quot;: 1, &quot;Soul Dust&quot;: 1}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Enchant Chest - Minor Stats</a></td>
           <td class="prof">Enchanting</td>
           <td class="num">3</td>
@@ -511,7 +613,7 @@
           <td class="num">1</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Enchanting" data-name="enchant gloves - fishing" data-mats="{&quot;Blackmouth Oil&quot;: 1, &quot;Soul Dust&quot;: 1}">
+        <tr data-prof="Enchanting" data-name="enchant gloves - fishing" data-mats="{&quot;Soul Dust&quot;: 1, &quot;Blackmouth Oil&quot;: 1}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Enchant Gloves - Fishing</a></td>
           <td class="prof">Enchanting</td>
           <td class="num">2</td>
@@ -553,7 +655,7 @@
           <td class="num">5</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Enchanting" data-name="enchant shield - frost resistance" data-mats="{&quot;Frost Oil&quot;: 1, &quot;Large Radiant Shard&quot;: 1}">
+        <tr data-prof="Enchanting" data-name="enchant shield - frost resistance" data-mats="{&quot;Large Radiant Shard&quot;: 1, &quot;Frost Oil&quot;: 1}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Enchant Shield - Frost Resistance</a></td>
           <td class="prof">Enchanting</td>
           <td class="num">2</td>
@@ -631,13 +733,13 @@
           <td class="num">5</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Enchanting" data-name="enchant weapon - lesser beastslayer" data-mats="{&quot;Small Glowing Shard&quot;: 1, &quot;Large Fang&quot;: 1}">
+        <tr data-prof="Enchanting" data-name="enchant weapon - lesser beastslayer" data-mats="{&quot;Large Fang&quot;: 1, &quot;Small Glowing Shard&quot;: 1}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Enchant Weapon - Lesser Beastslayer</a></td>
           <td class="prof">Enchanting</td>
           <td class="num">2</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Enchanting" data-name="enchant weapon - lesser striking" data-mats="{&quot;Large Glimmering Shard&quot;: 1, &quot;Soul Dust&quot;: 1}">
+        <tr data-prof="Enchanting" data-name="enchant weapon - lesser striking" data-mats="{&quot;Soul Dust&quot;: 1, &quot;Large Glimmering Shard&quot;: 1}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Enchant Weapon - Lesser Striking</a></td>
           <td class="prof">Enchanting</td>
           <td class="num">2</td>
@@ -667,7 +769,7 @@
           <td class="num">5</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Enchanting" data-name="enchant weapon - striking" data-mats="{&quot;Large Glowing Shard&quot;: 1, &quot;Greater Mystic Essence&quot;: 1}">
+        <tr data-prof="Enchanting" data-name="enchant weapon - striking" data-mats="{&quot;Greater Mystic Essence&quot;: 1, &quot;Large Glowing Shard&quot;: 1}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Enchant Weapon - Striking</a></td>
           <td class="prof">Enchanting</td>
           <td class="num">2</td>
@@ -757,7 +859,7 @@
           <td class="num">2</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Enchanting" data-name="runed golden rod" data-mats="{&quot;Greater Astral Essence&quot;: 1, &quot;Iridescent Pearl&quot;: 1, &quot;Soul Dust&quot;: 1, &quot;Golden Rod&quot;: 1}">
+        <tr data-prof="Enchanting" data-name="runed golden rod" data-mats="{&quot;Greater Astral Essence&quot;: 1, &quot;Iridescent Pearl&quot;: 1, &quot;Golden Rod&quot;: 1, &quot;Soul Dust&quot;: 1}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Runed Golden Rod</a></td>
           <td class="prof">Enchanting</td>
           <td class="num">4</td>
@@ -769,13 +871,13 @@
           <td class="num">1</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Enchanting" data-name="runed truesilver rod" data-mats="{&quot;Black Pearl&quot;: 1, &quot;Greater Mystic Essence&quot;: 1, &quot;Vision Dust&quot;: 1, &quot;Truesilver Rod&quot;: 1}">
+        <tr data-prof="Enchanting" data-name="runed truesilver rod" data-mats="{&quot;Black Pearl&quot;: 1, &quot;Greater Mystic Essence&quot;: 1, &quot;Truesilver Rod&quot;: 1, &quot;Vision Dust&quot;: 1}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Runed Truesilver Rod</a></td>
           <td class="prof">Enchanting</td>
           <td class="num">4</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Enchanting" data-name="wizard oil" data-mats="{&quot;Crystal Vial&quot;: 1, &quot;Firebloom&quot;: 2}">
+        <tr data-prof="Enchanting" data-name="wizard oil" data-mats="{&quot;Firebloom&quot;: 2, &quot;Crystal Vial&quot;: 1}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Wizard Oil</a></td>
           <td class="prof">Enchanting</td>
           <td class="num">2</td>
@@ -787,7 +889,7 @@
           <td class="num">1</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Fishing" data-name="fish bowl" data-mats="{&quot;Raw Brilliant Smallfish&quot;: 1, &quot;Empty Vial&quot;: 1}">
+        <tr data-prof="Fishing" data-name="fish bowl" data-mats="{&quot;Empty Vial&quot;: 1, &quot;Raw Brilliant Smallfish&quot;: 1}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Fish Bowl</a></td>
           <td class="prof">Fishing</td>
           <td class="num">2</td>
@@ -889,7 +991,7 @@
           <td class="num">2</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Tailoring" data-name="enchanted runecloth bag" data-mats="{&quot;Bolt of Runecloth&quot;: 5, &quot;Rune Thread&quot;: 2}">
+        <tr data-prof="Tailoring" data-name="enchanted runecloth bag" data-mats="{&quot;Rune Thread&quot;: 2, &quot;Bolt of Runecloth&quot;: 5}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Enchanted Runecloth Bag</a></td>
           <td class="prof">Tailoring</td>
           <td class="num">2</td>
@@ -913,7 +1015,7 @@
           <td class="num">4</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Tailoring" data-name="felcloth shoulders" data-mats="{&quot;Bolt of Runecloth&quot;: 7, &quot;Demonic Rune&quot;: 4, &quot;Rugged Leather&quot;: 4, &quot;Felcloth&quot;: 6, &quot;Rune Thread&quot;: 2}">
+        <tr data-prof="Tailoring" data-name="felcloth shoulders" data-mats="{&quot;Bolt of Runecloth&quot;: 7, &quot;Demonic Rune&quot;: 4, &quot;Rugged Leather&quot;: 4, &quot;Rune Thread&quot;: 2, &quot;Felcloth&quot;: 6}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Felcloth Shoulders</a></td>
           <td class="prof">Tailoring</td>
           <td class="num">5</td>
@@ -943,13 +1045,13 @@
           <td class="num">5</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Tailoring" data-name="green linen bracers" data-mats="{&quot;Green Dye&quot;: 1, &quot;Coarse Thread&quot;: 2, &quot;Bolt of Linen Cloth&quot;: 3}">
+        <tr data-prof="Tailoring" data-name="green linen bracers" data-mats="{&quot;Bolt of Linen Cloth&quot;: 3, &quot;Green Dye&quot;: 1, &quot;Coarse Thread&quot;: 2}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Green Linen Bracers</a></td>
           <td class="prof">Tailoring</td>
           <td class="num">3</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Tailoring" data-name="green silken shoulders" data-mats="{&quot;Bolt of Silk Cloth&quot;: 5, &quot;Silken Thread&quot;: 2}">
+        <tr data-prof="Tailoring" data-name="green silken shoulders" data-mats="{&quot;Silken Thread&quot;: 2, &quot;Bolt of Silk Cloth&quot;: 5}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Green Silken Shoulders</a></td>
           <td class="prof">Tailoring</td>
           <td class="num">2</td>
@@ -967,7 +1069,7 @@
           <td class="num">3</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Tailoring" data-name="inferno gloves" data-mats="{&quot;Essence of Fire&quot;: 10, &quot;Rune Thread&quot;: 2, &quot;Star Ruby&quot;: 2, &quot;Bolt of Runecloth&quot;: 12}">
+        <tr data-prof="Tailoring" data-name="inferno gloves" data-mats="{&quot;Star Ruby&quot;: 2, &quot;Rune Thread&quot;: 2, &quot;Essence of Fire&quot;: 10, &quot;Bolt of Runecloth&quot;: 12}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Inferno Gloves</a></td>
           <td class="prof">Tailoring</td>
           <td class="num">4</td>
@@ -1009,13 +1111,13 @@
           <td class="num">5</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Tailoring" data-name="novice arcanist&#x27;s sash" data-mats="{&quot;Minor Mana Potion&quot;: 2, &quot;Fine Thread&quot;: 2, &quot;Bolt of Linen Cloth&quot;: 8}">
+        <tr data-prof="Tailoring" data-name="novice arcanist&#x27;s sash" data-mats="{&quot;Bolt of Linen Cloth&quot;: 8, &quot;Minor Mana Potion&quot;: 2, &quot;Fine Thread&quot;: 2}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Novice Arcanist&#x27;s Sash</a></td>
           <td class="prof">Tailoring</td>
           <td class="num">3</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Tailoring" data-name="novice ardent&#x27;s sash" data-mats="{&quot;Fine Thread&quot;: 2, &quot;Bolt of Linen Cloth&quot;: 12, &quot;Minor Healing Potion&quot;: 2}">
+        <tr data-prof="Tailoring" data-name="novice ardent&#x27;s sash" data-mats="{&quot;Bolt of Linen Cloth&quot;: 12, &quot;Fine Thread&quot;: 2, &quot;Minor Healing Potion&quot;: 2}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Novice Ardent&#x27;s Sash</a></td>
           <td class="prof">Tailoring</td>
           <td class="num">3</td>
@@ -1099,13 +1201,13 @@
           <td class="num">3</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Tailoring" data-name="runecloth reagent bag" data-mats="{&quot;Rugged Leather&quot;: 2, &quot;Viridian Dye&quot;: 1, &quot;Rune Thread&quot;: 1, &quot;Bolt of Runecloth&quot;: 5}">
+        <tr data-prof="Tailoring" data-name="runecloth reagent bag" data-mats="{&quot;Viridian Dye&quot;: 1, &quot;Rugged Leather&quot;: 2, &quot;Rune Thread&quot;: 1, &quot;Bolt of Runecloth&quot;: 5}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Runecloth Reagent Bag</a></td>
           <td class="prof">Tailoring</td>
           <td class="num">4</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Tailoring" data-name="runecloth shoulders" data-mats="{&quot;Ironweb Spider Silk&quot;: 2, &quot;Rune Thread&quot;: 1, &quot;Rugged Leather&quot;: 4, &quot;Bolt of Runecloth&quot;: 7}">
+        <tr data-prof="Tailoring" data-name="runecloth shoulders" data-mats="{&quot;Rune Thread&quot;: 1, &quot;Ironweb Spider Silk&quot;: 2, &quot;Rugged Leather&quot;: 4, &quot;Bolt of Runecloth&quot;: 7}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Runecloth Shoulders</a></td>
           <td class="prof">Tailoring</td>
           <td class="num">4</td>
@@ -1141,7 +1243,7 @@
           <td class="num">2</td>
           <td class="muted">scanned</td>
         </tr>
-        <tr data-prof="Tailoring" data-name="spidersilk boots" data-mats="{&quot;Bolt of Silk Cloth&quot;: 2, &quot;Medium Leather&quot;: 4}">
+        <tr data-prof="Tailoring" data-name="spidersilk boots" data-mats="{&quot;Medium Leather&quot;: 4, &quot;Bolt of Silk Cloth&quot;: 2}">
           <td class="name"><a href="#" class="recipe-link" onclick="showMats(this); return false;">Spidersilk Boots</a></td>
           <td class="prof">Tailoring</td>
           <td class="num">2</td>
